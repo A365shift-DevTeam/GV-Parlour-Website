@@ -5,18 +5,18 @@ export default function Footer({ theme, onOpenLegal }) {
   const isDark = theme !== 'light';
 
   const academyLinks = [
-    { label: 'Basic', href: '#services-courses' },
-    { label: 'Standard', href: '#services-courses' },
-    { label: 'Advanced', href: '#services-courses' },
-    { label: 'Custom Syllabus', href: '#services-courses' },
+    { label: 'Basic', href: '#courses' },
+    { label: 'Standard', href: '#courses' },
+    { label: 'Advanced', href: '#courses' },
+    { label: 'Custom Syllabus', href: '#courses' },
   ];
 
   const parlourLinks = [
-    { label: 'Hydrafacial', href: '#services-courses' },
-    { label: 'Skin Treatment', href: '#services-courses' },
-    { label: 'Nail', href: '#services-courses' },
-    { label: 'Hair', href: '#services-courses' },
-    { label: 'Makeup', href: '#services-courses' },
+    { label: 'Hydrafacial', href: '#services' },
+    { label: 'Skin Treatment', href: '#services' },
+    { label: 'Nail', href: '#services' },
+    { label: 'Hair', href: '#services' },
+    { label: 'Makeup', href: '#services' },
   ];
 
   const studioLinks = [

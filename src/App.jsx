@@ -1,8 +1,9 @@
 import React, { useState, useEffect } from 'react';
-import { Crown, Scissors, Camera, MapPin, Heart } from 'lucide-react';
+import { Crown, Scissors, GraduationCap, Camera, MapPin, Heart } from 'lucide-react';
 import Header from './components/Header';
 import ScrollHeroCanvas from './components/ScrollHeroCanvas';
-import ServicesAndCourses from './components/ServicesAndCourses';
+import Services from './components/Services';
+import Courses from './components/Courses';
 import MediaGallery from './components/MediaGallery';
 import FounderAndCertificates from './components/FounderAndCertificates';
 import ContactUs from './components/ContactUs';
@@ -115,7 +116,9 @@ export default function App() {
           </>
         )}
         <SectionSeparator theme={theme} icon={Scissors} rotateIcon />
-        {/* <ServicesAndCourses theme={theme} />
+        <Services theme={theme} />
+        <SectionSeparator theme={theme} icon={GraduationCap} />
+        {/* <Courses theme={theme} />
         <SectionSeparator theme={theme} icon={Camera} /> */}
         <MediaGallery theme={theme} />
         <SectionSeparator theme={theme} icon={MapPin} />

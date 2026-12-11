@@ -543,7 +543,7 @@ export default function ScrollHeroCanvas({ theme }) {
         {/* Deliberately not a second pill — a text link keeps one clear
             primary action and reads more editorial than a matched pair. */}
         <a
-          href="#services-courses"
+          href="#services"
           onClick={openChatbot}
           className="group font-mono text-[11px] tracking-[0.22em] text-[#f4e6bd]/85 uppercase transition-colors hover:text-[#e7c960]"
         >
