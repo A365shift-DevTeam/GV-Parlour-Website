@@ -1,6 +1,5 @@
 import React, { useState } from 'react';
 import {
-  Clock,
   ChevronRight,
   Scissors,
   Wind,
@@ -254,7 +253,7 @@ export default function Services({ theme }) {
           eyebrow="Salon"
           title="Our"
           accent="Services"
-          sub="Pick a category and a treatment group to see every service and how long it takes."
+          sub="Pick a category and a treatment group to see every service we offer."
           isDark={isDark}
         />
 
@@ -378,23 +377,11 @@ export default function Services({ theme }) {
                   isDark ? 'bg-[#D4AF37]/15' : 'bg-[#D4AF37]/20'
                 }`}
               >
-                {group.items.map(([name, time, desc]) => (
+                {group.items.map(([name, , desc]) => (
                   <li key={name} className={`flex flex-col gap-2 p-5 sm:p-6 ${cellBg}`}>
-                    <div className="flex items-start justify-between gap-3">
-                      <h4 className={`text-[15px] font-semibold leading-snug ${isDark ? 'text-white' : 'text-stone-900'}`}>
-                        {name}
-                      </h4>
-                      {time && (
-                        <span
-                          className={`inline-flex shrink-0 items-center gap-1.5 whitespace-nowrap pt-0.5 text-xs font-semibold ${
-                            isDark ? 'text-[#E7C960]' : 'text-[#8A6D1F]'
-                          }`}
-                        >
-                          <Clock className="w-3.5 h-3.5" />
-                          {time}
-                        </span>
-                      )}
-                    </div>
+                    <h4 className={`text-[15px] font-semibold leading-snug ${isDark ? 'text-white' : 'text-stone-900'}`}>
+                      {name}
+                    </h4>
                     {desc && (
                       <p className={`text-xs leading-relaxed ${isDark ? 'text-stone-400' : 'text-stone-600'}`}>{desc}</p>
                     )}
