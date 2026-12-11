@@ -34,101 +34,6 @@ const FACIAL = 'A relaxing facial treatment with cleansing and skin care selecte
 
 const CATEGORIES = [
   {
-    id: 'hair',
-    label: 'Hair',
-    groups: [
-      {
-        title: 'Haircuts',
-        items: [
-          ['Straight Haircut', '30 min', HAIRCUT],
-          ['U Haircut', '30 min', HAIRCUT],
-          ['V Haircut', '30 min', HAIRCUT],
-          ['Style Haircuts', '30 min', HAIRCUT],
-        ],
-      },
-      {
-        title: 'Wash & styling',
-        items: [
-          ['Hair Wash', '20 min', HAIR_CARE],
-          ['Blow-dry Setting', '45 min', HAIR_CARE],
-          ['Ironing', '45 min', HAIR_CARE],
-          ['Tongs', '45 min', HAIR_CARE],
-        ],
-      },
-      {
-        title: 'Hair colour',
-        items: [
-          ['Root Touch-up', '1 hr 15 min', HAIR_CARE],
-          ['Highlights [per foil]', '1 hr 30 min', 'Selected sections or strands of hair are lightened or coloured, commonly using foil for structured brightness, and can be done as a partial or full head.'],
-          ['Global [short]', '20 min', GLOBAL],
-          ['Global [medium]', '20 min', GLOBAL],
-          ['Global [long]', '20 min', GLOBAL],
-          ['Global + Highlights', '1 hr 30 min', 'A combined service that colours your entire base shade while adding lighter foils for contrast and depth.'],
-          ['Balayage Hair Colour', '1 hr 30 min', HAIR_CARE],
-        ],
-      },
-      {
-        title: 'Hair spa & treatments',
-        items: [
-          ['Head Massage', '45 min', HAIR_CARE],
-          ['Hair Spa [short]', '45 min', HAIR_CARE],
-          ['Hair Spa [medium]', '45 min', HAIR_CARE],
-          ['Hair Spa [long mid back]', '45 min', HAIR_CARE],
-          ['Hair Spa [long waist]', '45 min', HAIR_CARE],
-          ['Split Ends [hair wash included]', '45 min', HAIR_CARE],
-          ['Dandruff Treatment', '20 min', 'Includes a gentle exfoliating scrub to clear buildup, a purifying anti-dandruff wash, and a cooling, nutrient-rich scalp mask paired with a relaxing massage.'],
-          ['Frizzy Hair Treatment', '1 hr', HAIR_CARE],
-        ],
-      },
-    ],
-  },
-  {
-    id: 'makeup',
-    label: 'Makeup',
-    groups: [
-      {
-        title: 'Bridal & engagement',
-        items: [
-          ['Bridal Makeup', '', 'A luxurious bridal makeup experience designed to make your special day unforgettable. Includes personalised makeup, flawless skin preparation, beautifully defined eyes and a long-lasting finish tailored to your bridal look.'],
-          ['Engagement Makeup', '', 'Look radiant and elegant on your engagement day with makeup customised to your outfit, skin tone and personal style. Features flawless base makeup, beautifully defined eyes and a picture-perfect finish.'],
-        ],
-      },
-      {
-        title: 'Makeup & draping',
-        items: [
-          ['Basic Makeup', '', ''],
-          ['Saree Draping', '', ''],
-        ],
-      },
-    ],
-  },
-  {
-    id: 'nails',
-    label: 'Nails',
-    groups: [
-      {
-        title: 'Polish & extensions',
-        items: [
-          ['Normal Polish', '20 min', 'Nails are trimmed to your preferred length, edges smoothed and shaped with a nail file, then finished with normal polish.'],
-          ['Gel Polish', '30 min', 'Nails are trimmed to your preferred length, edges smoothed and shaped with a nail file, then finished with gel polish.'],
-          ['Press-on Nails', '1 hr', 'Style your nails in a quick and easy way. (Lasts one week)'],
-          ['Gel Extension', '1 hr 30 min', 'Lightweight, flexible and glossy. Built with a gentle, odour-free gel formula for natural-looking length and lasting shine. (Lasts 3–4 weeks)'],
-          ['Polygel', '2 hr', 'Stronger than hard gel, lighter than acrylic. A durable hybrid formula custom-sculpted for extra strength without the weight or fumes. (Lasts 3–4 weeks)'],
-        ],
-      },
-      {
-        title: 'Nail art',
-        items: [
-          ['Nail Art [per finger]', '10 min', NAIL_FINISH],
-          ['Chrome Nails [per finger]', '10 min', NAIL_FINISH],
-          ['French [per finger]', '15 min', 'Nail art'],
-          ['Cat Eye [per finger]', '15 min', 'Nail art'],
-          ['French Chrome [per finger]', '15 min', 'Nail art'],
-        ],
-      },
-    ],
-  },
-  {
     id: 'skin',
     label: 'Skin',
     groups: [
@@ -202,6 +107,101 @@ const CATEGORIES = [
       },
     ],
   },
+  {
+    id: 'hair',
+    label: 'Hair',
+    groups: [
+      {
+        title: 'Haircuts',
+        items: [
+          ['Straight Haircut', '30 min', HAIRCUT],
+          ['U Haircut', '30 min', HAIRCUT],
+          ['V Haircut', '30 min', HAIRCUT],
+          ['Style Haircuts', '30 min', HAIRCUT],
+        ],
+      },
+      {
+        title: 'Wash & styling',
+        items: [
+          ['Hair Wash', '20 min', HAIR_CARE],
+          ['Blow-dry Setting', '45 min', HAIR_CARE],
+          ['Ironing', '45 min', HAIR_CARE],
+          ['Tongs', '45 min', HAIR_CARE],
+        ],
+      },
+      {
+        title: 'Hair colour',
+        items: [
+          ['Root Touch-up', '1 hr 15 min', HAIR_CARE],
+          ['Highlights [per foil]', '1 hr 30 min', 'Selected sections or strands of hair are lightened or coloured, commonly using foil for structured brightness, and can be done as a partial or full head.'],
+          ['Global [short]', '20 min', GLOBAL],
+          ['Global [medium]', '20 min', GLOBAL],
+          ['Global [long]', '20 min', GLOBAL],
+          ['Global + Highlights', '1 hr 30 min', 'A combined service that colours your entire base shade while adding lighter foils for contrast and depth.'],
+          ['Balayage Hair Colour', '1 hr 30 min', HAIR_CARE],
+        ],
+      },
+      {
+        title: 'Hair spa & treatments',
+        items: [
+          ['Head Massage', '45 min', HAIR_CARE],
+          ['Hair Spa [short]', '45 min', HAIR_CARE],
+          ['Hair Spa [medium]', '45 min', HAIR_CARE],
+          ['Hair Spa [long mid back]', '45 min', HAIR_CARE],
+          ['Hair Spa [long waist]', '45 min', HAIR_CARE],
+          ['Split Ends [hair wash included]', '45 min', HAIR_CARE],
+          ['Dandruff Treatment', '20 min', 'Includes a gentle exfoliating scrub to clear buildup, a purifying anti-dandruff wash, and a cooling, nutrient-rich scalp mask paired with a relaxing massage.'],
+          ['Frizzy Hair Treatment', '1 hr', HAIR_CARE],
+        ],
+      },
+    ],
+  },
+  {
+    id: 'nails',
+    label: 'Nails',
+    groups: [
+      {
+        title: 'Polish & extensions',
+        items: [
+          ['Normal Polish', '20 min', 'Nails are trimmed to your preferred length, edges smoothed and shaped with a nail file, then finished with normal polish.'],
+          ['Gel Polish', '30 min', 'Nails are trimmed to your preferred length, edges smoothed and shaped with a nail file, then finished with gel polish.'],
+          ['Press-on Nails', '1 hr', 'Style your nails in a quick and easy way. (Lasts one week)'],
+          ['Gel Extension', '1 hr 30 min', 'Lightweight, flexible and glossy. Built with a gentle, odour-free gel formula for natural-looking length and lasting shine. (Lasts 3–4 weeks)'],
+          ['Polygel', '2 hr', 'Stronger than hard gel, lighter than acrylic. A durable hybrid formula custom-sculpted for extra strength without the weight or fumes. (Lasts 3–4 weeks)'],
+        ],
+      },
+      {
+        title: 'Nail art',
+        items: [
+          ['Nail Art [per finger]', '10 min', NAIL_FINISH],
+          ['Chrome Nails [per finger]', '10 min', NAIL_FINISH],
+          ['French [per finger]', '15 min', 'Nail art'],
+          ['Cat Eye [per finger]', '15 min', 'Nail art'],
+          ['French Chrome [per finger]', '15 min', 'Nail art'],
+        ],
+      },
+    ],
+  },
+  {
+    id: 'makeup',
+    label: 'Makeup',
+    groups: [
+      {
+        title: 'Bridal & engagement',
+        items: [
+          ['Bridal Makeup', '', 'A luxurious bridal makeup experience designed to make your special day unforgettable. Includes personalised makeup, flawless skin preparation, beautifully defined eyes and a long-lasting finish tailored to your bridal look.'],
+          ['Engagement Makeup', '', 'Look radiant and elegant on your engagement day with makeup customised to your outfit, skin tone and personal style. Features flawless base makeup, beautifully defined eyes and a picture-perfect finish.'],
+        ],
+      },
+      {
+        title: 'Makeup & draping',
+        items: [
+          ['Basic Makeup', '', ''],
+          ['Saree Draping', '', ''],
+        ],
+      },
+    ],
+  },
 ];
 
 const GROUP_ICONS = {
@@ -226,7 +226,7 @@ const plural = (n) => `${n} ${n === 1 ? 'service' : 'services'}`;
 
 export default function Services({ theme }) {
   const isDark = theme !== 'light';
-  const [activeId, setActiveId] = useState('hair');
+  const [activeId, setActiveId] = useState('skin');
   const [groupIdx, setGroupIdx] = useState(0);
 
   const category = CATEGORIES.find((c) => c.id === activeId);
