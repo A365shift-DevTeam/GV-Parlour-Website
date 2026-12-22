@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://gvstudio.in/</loc>
-    <lastmod>2026-08-31</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -25,6 +25,46 @@
     <image:image>
       <image:loc>https://gvstudio.in/assets/certificates/certificate-4.webp</image:loc>
       <image:title>The Cover Girl Masterclass Lakme Academy ELLE</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://gvstudio.in/assets/brand/hero-poster.jpg</image:loc>
+      <image:title>GV Studio - Salon and Beauty Academy in Coimbatore</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://gvstudio.in/assets/gallery/makeup-1.webp</image:loc>
+      <image:title>Bridal HD Makeover at GV Studio</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://gvstudio.in/assets/gallery/hair-1.webp</image:loc>
+      <image:title>Global Hair Colour at GV Studio</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://gvstudio.in/assets/gallery/makeup-3.webp</image:loc>
+      <image:title>Makeover Partner - GV Studio</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://gvstudio.in/assets/gallery/hair-3.webp</image:loc>
+      <image:title>Hairstyling at GV Studio</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://gvstudio.in/assets/gallery/makeup-5.webp</image:loc>
+      <image:title>Editorial Makeup by GV Studio</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://gvstudio.in/assets/gallery/makeup-4.webp</image:loc>
+      <image:title>Glam Look by GV Studio</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://gvstudio.in/assets/gallery/hair-2.webp</image:loc>
+      <image:title>Haircut at GV Studio</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://gvstudio.in/assets/gallery/hair-4.webp</image:loc>
+      <image:title>Haircut Before and After at GV Studio</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://gvstudio.in/assets/gallery/makeup-2.webp</image:loc>
+      <image:title>Chair Session at GV Studio</image:title>
     </image:image>
   </url>
 </urlset>
