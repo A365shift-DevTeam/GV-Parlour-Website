@@ -85,7 +85,7 @@ export default function LegalPage({ initialTab = 'terms', onBack, theme, onToggl
           <div className="flex items-center gap-2.5">
             <div className="h-9 w-9 overflow-hidden rounded-full bg-gradient-to-br from-[#E7C960] to-[#8A6D1F] p-[1.5px]">
               <img
-                src="/assets/logo_dark.jpg"
+                src="/assets/brand/logo.jpg"
                 alt="GV Studio"
                 className="h-full w-full rounded-full object-cover bg-black"
               />

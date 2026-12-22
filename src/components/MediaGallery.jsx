@@ -1,7 +1,6 @@
 import React, { useState, useEffect, useCallback, useMemo } from 'react';
 import { createPortal } from 'react-dom';
 import { Play, X, ChevronLeft, ChevronRight } from 'lucide-react';
-import { sizedSrc, sizedSrcSet } from '../utils/sizedImage';
 
 const FILTERS = [
   { id: 'images', label: 'Pictures' },
@@ -20,7 +19,7 @@ const LOOKS = [
     kind: 'image',
     title: 'Bridal HD Makeover',
     // subtitle: 'Flawless bridal & event makeup',
-    src: '/assets/makeup.webp',
+    src: '/assets/gallery/makeup-1.webp',
     category: 'bridal',
     featured: true,
     objectPosition: 'center 30%',
@@ -30,7 +29,7 @@ const LOOKS = [
     kind: 'image',
     title: 'Global hair colour',
     // subtitle: 'Modern cuts & professional finish',
-    src: '/assets/hair.webp',
+    src: '/assets/gallery/hair-1.webp',
     category: 'hair',
     objectPosition: 'center 25%',
   },
@@ -39,7 +38,7 @@ const LOOKS = [
     kind: 'image',
     title: 'Makeover partner',
     // subtitle: 'Editorial full glam look',
-    src: '/assets/makeup3.webp',
+    src: '/assets/gallery/makeup-3.webp',
     category: 'makeup',
     /* subject sits mid-left — keep face in frame */
     objectPosition: '42% 18%',
@@ -49,7 +48,7 @@ const LOOKS = [
     kind: 'image',
     title: 'Hairstyling',
     // subtitle: 'Everyday elegance, elevated',
-    src: '/assets/look.webp',
+    src: '/assets/gallery/hair-3.webp',
     category: 'bridal',
     objectPosition: 'center 20%',
   },
@@ -58,7 +57,7 @@ const LOOKS = [
     kind: 'image',
     title: 'Editorial Makeup',
     // subtitle: 'Camera-ready beauty finish',
-    src: '/assets/makeup5.webp',
+    src: '/assets/gallery/makeup-5.webp',
     category: 'makeup',
     objectPosition: 'center 22%',
   },
@@ -67,7 +66,7 @@ const LOOKS = [
     kind: 'image',
     title: 'Glam Look',
     // subtitle: 'Behind the chair — live makeover',
-    src: '/assets/makeup4.webp',
+    src: '/assets/gallery/makeup-4.webp',
     category: 'makeup',
     /* face is mid-frame; avoid cropping to the raised arm */
     objectPosition: 'center 48%',
@@ -77,7 +76,7 @@ const LOOKS = [
     kind: 'image',
     title: 'Haircut',
     // subtitle: 'Global colour & soft highlights',
-    src: '/assets/hair2.webp',
+    src: '/assets/gallery/hair-2.webp',
     category: 'hair',
     objectPosition: 'center 20%',
   },
@@ -86,7 +85,7 @@ const LOOKS = [
     kind: 'image',
     title: 'Haircut',
     // subtitle: 'Full glam transformation',
-    src: '/assets/look2.webp',
+    src: '/assets/gallery/hair-4.webp',
     category: 'bridal',
     objectPosition: 'center 25%',
   },
@@ -95,7 +94,7 @@ const LOOKS = [
     kind: 'image',
     title: 'Chair Session',
     // subtitle: 'Artist-led styling in studio',
-    src: '/assets/makeup2.webp',
+    src: '/assets/gallery/makeup-2.webp',
     category: 'makeup',
     /* keep both artist + client faces in frame */
     objectPosition: '55% 20%',
@@ -108,7 +107,7 @@ const REELS = [
     kind: 'video',
     title: 'Bridal HD Masterclass',
     subtitle: 'HD bridal makeover session',
-    poster: '/assets/makeup.webp',
+    poster: '/assets/gallery/makeup-1.webp',
     src: 'https://assets.mixkit.co/videos/preview/mixkit-woman-getting-a-facial-treatment-41381-large.mp4',
     duration: '0:45',
     category: 'bridal',
@@ -118,7 +117,7 @@ const REELS = [
     kind: 'video',
     title: 'Cut & Style Reel',
     subtitle: 'Modern haircut techniques',
-    poster: '/assets/hair.webp',
+    poster: '/assets/gallery/hair-1.webp',
     src: 'https://assets.mixkit.co/videos/preview/mixkit-hairdresser-cutting-hair-to-a-client-40540-large.mp4',
     duration: '1:10',
     category: 'hair',
@@ -128,7 +127,7 @@ const REELS = [
     kind: 'video',
     title: 'Festive Makeover',
     subtitle: 'Traditional look walkthrough',
-    poster: '/assets/makeup4.webp',
+    poster: '/assets/gallery/makeup-4.webp',
     src: 'https://assets.mixkit.co/videos/preview/mixkit-hands-of-a-woman-getting-a-manicure-41380-large.mp4',
     duration: '0:35',
     category: 'makeup',
@@ -138,7 +137,7 @@ const REELS = [
     kind: 'video',
     title: 'Colour & Gloss',
     subtitle: 'Balayage & fashion shades',
-    poster: '/assets/hair2.webp',
+    poster: '/assets/gallery/hair-2.webp',
     src: 'https://assets.mixkit.co/videos/preview/mixkit-stylist-combing-a-woman-s-hair-40542-large.mp4',
     duration: '0:55',
     category: 'hair',
@@ -335,13 +334,7 @@ export default function MediaGallery({ theme }) {
                 >
                   <div className={`relative w-full h-full overflow-hidden ${aspectClass}`}>
                     <img
-                      src={sizedSrc(img.src, 480)}
-                      srcSet={sizedSrcSet(img.src, [480, 800])}
-                      sizes={
-                        isFeatured
-                          ? '(min-width: 1024px) 592px, (min-width: 768px) 66vw, 100vw'
-                          : '(min-width: 1024px) 288px, (min-width: 768px) 33vw, 50vw'
-                      }
+                      src={img.src}
                       alt={img.title}
                       width="600"
                       height="750"

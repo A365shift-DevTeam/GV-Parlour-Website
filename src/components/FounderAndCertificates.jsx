@@ -16,7 +16,6 @@ import {
   Star,
   Quote,
 } from 'lucide-react';
-import { sizedSrc, sizedSrcSet } from '../utils/sizedImage';
 
 /* Founder philosophy — client-supplied copy, sentence-cased and typo-corrected */
 const PHILOSOPHY_QUOTE_LEAD = 'True mastery isn’t just about executing a flawless look.';
@@ -33,7 +32,7 @@ const PHILOSOPHY_REST = [
 const CERTIFICATES = [
   {
     id: 'lakme-advanced-beauty-therapy',
-    src: '/assets/certificate-1.webp',
+    src: '/assets/certificates/certificate-1.webp',
     pdfUrl: '/assets/Certificate 1.pdf',
     title: 'Certificate of Merit · Advanced Beauty Therapy',
     subtitle: '574 Hours Professional Course · Coimbatore-Peelamedu',
@@ -41,7 +40,7 @@ const CERTIFICATES = [
   },
   {
     id: 'lakme-nail-technician',
-    src: '/assets/certificate-2.webp',
+    src: '/assets/certificates/certificate-2.webp',
     pdfUrl: '/assets/Certificate 2.pdf',
     title: 'Certificate of Merit · Nail Technician',
     subtitle: '120 Hours Professional Course · Bengaluru-Jayanagar',
@@ -49,7 +48,7 @@ const CERTIFICATES = [
   },
   {
     id: 'prime-fashion-week',
-    src: '/assets/certificate-3.webp',
+    src: '/assets/certificates/certificate-3.webp',
     pdfUrl: '/assets/Certificate 3.pdf',
     title: 'Prime Fashion Week · Certificate of Recognition',
     subtitle: 'Hair & Makeup Partner · Season 2 Bangalore',
@@ -57,7 +56,7 @@ const CERTIFICATES = [
   },
   {
     id: 'cover-girl-masterclass',
-    src: '/assets/certificate-4.webp',
+    src: '/assets/certificates/certificate-4.webp',
     pdfUrl: '/assets/Certificate 4.pdf',
     title: 'The Cover Girl Masterclass · Certificate of Participation',
     subtitle: 'Fashion Styling Masterclass by Anisha Jain',
@@ -251,7 +250,7 @@ function CertificateCarouselModal({ isDark, open, onClose, index, setIndex }) {
                     }`}
                   >
                     <img
-                      src={sizedSrc(cert.src, 320)}
+                      src={cert.src}
                       alt={cert.title}
                       width="96"
                       height="64"
@@ -300,7 +299,7 @@ const FEEDBACKS = [
     quote:
       '“I was honestly amazed by how much I could learn and improve in just 10 classes. Ms. Vidya taught me that makeup and styling should enhance natural features.”',
     fullTitle: 'Personalized Makeup & Hairstyling Class Review',
-    src: '/assets/GV studio review.webp',
+    src: '/assets/reviews/review-novya.webp',
     alt: 'Review by Novya',
     width: 865,
     height: 920,
@@ -315,7 +314,7 @@ const FEEDBACKS = [
     quote:
       '“I really loved how the nails turned out! As it was my first time, the process was so smooth and easy. And my brows were looking perfect in shape and denser too!”',
     fullTitle: 'Nails & Professional Makeup Review',
-    src: '/assets/GV feedback 2.webp',
+    src: '/assets/reviews/review-swetha.webp',
     alt: 'Client feedback by Swetha for Nails & Makeup',
     width: 720,
     height: 1375,
@@ -687,7 +686,7 @@ function FounderAndCertificates({ theme, compact = false }) {
             }`}
           >
             <img
-              src={sizedSrc('/assets/founder.webp', 160)}
+              src={'/assets/founder/founder.webp'}
               alt=""
               className="h-12 w-12 shrink-0 rounded-xl object-cover object-top"
             />
@@ -776,7 +775,7 @@ function FounderAndCertificates({ theme, compact = false }) {
               {CERTIFICATES.slice(0, 3).map((cert, i) => (
                 <img
                   key={cert.id}
-                  src={sizedSrc(cert.src, 320)}
+                  src={cert.src}
                   alt={cert.title}
                   width="56"
                   height="48"
@@ -833,9 +832,7 @@ function FounderAndCertificates({ theme, compact = false }) {
                 }`}
               >
                 <img
-                  src="/assets/founder.webp"
-                  srcSet={`${sizedSrcSet('/assets/founder.webp', [800])}, /assets/founder.webp 1254w`}
-                  sizes="(min-width: 1280px) 568px, 45vw"
+                  src="/assets/founder/founder.webp"
                   alt="Galla Vidya - Founder & Master Cosmetologist"
                   width="800"
                   height="1000"
@@ -1116,7 +1113,7 @@ function FounderAndCertificates({ theme, compact = false }) {
                 }`}
               >
                 <img
-                  src={sizedSrc('/assets/founder.webp', 160)}
+                  src={'/assets/founder/founder.webp'}
                   alt="Galla Vidya"
                   width="56"
                   height="56"
@@ -1159,7 +1156,7 @@ function FounderAndCertificates({ theme, compact = false }) {
                   aria-label={`View ${CERTIFICATES.length} certificates`}
                 >
                   <img
-                    src={sizedSrc(CERTIFICATES[0].src, 320)}
+                    src={CERTIFICATES[0].src}
                     alt="Certificate of Recognition"
                     width="144"
                     height="108"

@@ -4,9 +4,8 @@ import useIsMobile from '../hooks/useIsMobile';
 import openChatbot from '../utils/openChatbot';
 import FounderAndCertificates from './FounderAndCertificates';
 
-// WebP variant from scripts/make-image-variants.mjs (~half the .jpg). Also
-// preloaded in index.html — keep the two paths in sync.
-const HERO_POSTER = '/assets/sized/gv-studio-hero-poster-1280.webp';
+// Also preloaded in index.html — keep the two paths in sync.
+const HERO_POSTER = '/assets/brand/hero-poster.jpg';
 const ASPECT = 16 / 9;
 /**
  * Mobile browsers grow/shrink the viewport as the URL bar hides and shows —
